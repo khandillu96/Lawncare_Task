@@ -156,6 +156,7 @@ li {
   position: relative;
   background-color: #f2f2f2;
   text-indent: -9999px;
+  transition: all .3s;
 }
 
 .header-icons a::after {
@@ -255,6 +256,7 @@ h1 + form input::placeholder { font-size: 10px; }
   font-weight: bold;
   letter-spacing: 1px;
   text-transform: uppercase;
+  transition: all .3s;
 }
 
 .hamburger { display: none; }
@@ -431,6 +433,7 @@ h1 + form input::placeholder { font-size: 10px; }
   background-color: #4e9526;
   text-indent: -9999px;
   transform: translate(-50%, -50%);
+  transition: all .3s;
 }
 
 .play::before,
@@ -466,6 +469,7 @@ h1 + form input::placeholder { font-size: 10px; }
 .about-list:first-child { 
   background-color: #4e9526;
   color: #fff;
+  transition: all .3s;
 }
 
 .about-list {
@@ -480,6 +484,7 @@ h1 + form input::placeholder { font-size: 10px; }
   background-color: #fff;
   color: #424343;
   font-size: 13px;
+  transition: all .3s;
 }
 
 .about-list:last-child { margin-bottom: 9px; }
@@ -533,6 +538,7 @@ h1 + form input::placeholder { font-size: 10px; }
   color: #fbd342;
   font-size: 28px;
   font-weight: bold;
+  transition: all .3s;
 }
 /* contact-u end */
 
@@ -655,9 +661,11 @@ h1 + form input::placeholder { font-size: 10px; }
 
 .blog-link {
   padding: 6px 4%;
+  border: 1px solid transparent;
   margin-bottom: 12px;
   font-size: 12px;
   text-transform: capitalize;
+  transition: all .3s;
 }
 /*=================================
   main styling ends here
@@ -711,6 +719,7 @@ h1 + form input::placeholder { font-size: 10px; }
     background-color: #396c1b;
     color: #fff;
     font-size: 11px;
+    transition: all .3s;
 }
 /* footer top end */
 
@@ -758,6 +767,7 @@ h1 + form input::placeholder { font-size: 10px; }
    position: relative;
    background-color: #303030;
    text-indent: -9999px;
+   transition: all .3s;
 }
 
 .footer-icon:nth-child(2) a::before { content:  "\f09a"; }
@@ -774,6 +784,7 @@ h1 + form input::placeholder { font-size: 10px; }
   color: #fff;
   text-indent: 0;
   transform: translate(-50%, -50%);
+  transition: all .3s;
 }
 
 .footer-service h4,
@@ -793,6 +804,7 @@ h1 + form input::placeholder { font-size: 10px; }
   color: #fff;
   font-size: 13px;
   text-transform: capitalize;
+  transition: all .3s;
 }
 
 .footer-service  li a::before {
@@ -821,13 +833,16 @@ h1 + form input::placeholder { font-size: 10px; }
 
 .footer-contact ul li::before,
 .heart-icon::before {
-    padding-right: 18px;
-    float: left;
-    font-family: "fontAwesome";
-    text-indent: 0;
+  float: left;
+  padding-right: 18px;
+  font-family: "fontAwesome";
+  text-indent: 0;
 }
 
-.footer-contact li a { color: inherit; }
+.footer-contact li a { 
+  color: inherit; 
+  transition: all .3s;
+}
 
 .footer-time li > p {
   margin-bottom: 10px;
@@ -860,9 +875,29 @@ h1 + form input::placeholder { font-size: 10px; }
 =================================*/ 
 
 /*media query starts*/
-/*media query for 995px starts here*/
-@media only screen and (max-width: 995px) {
+/*media query for 1024px starts here for hover*/
+@media only screen and (min-width: 1024px) {
+  
+  .nav-menu a:hover { color:#e7c733; }
+  .about-list:hover .about-arrow { background-color: #e7c733 }
+  .subscribe:hover { color: #4f9423; }
+  .contact-us-content li a:hover { color: #fff; }
 
-
-
+  .header-icons li a:hover::after,
+  .footer-contact li a:hover,
+  .footer-icon a:hover::before,
+  .footer-service li a:hover { color: #4e9526; } 
+  
+  .home-banner a:hover,
+  .service-link:hover,
+  .blog-link:hover {
+    background-color: #fff;
+    color: #4e9526;
+    border: 1px solid #4e9526;
+  }
+  
+  .about-list:hover {
+    background-color: #4e9526;
+    color: #fff;
+  }
 }  
